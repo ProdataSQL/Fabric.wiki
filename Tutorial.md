@@ -1,8 +1,8 @@
-# Step 1: Ingest
+# Ingest
 Tutorial coming soon
-# Step 2: Extract
+# Extract
 Tutorial coming soon
-# Step 3: Load
+# Load
 Tutorial coming soon
-# Step 4: Refresh
+# Refresh
 Tutorial coming soon
